@@ -1,4 +1,4 @@
-Squidweird
+Copy of Squidweird
 
 
 A 2D Unity platformer prototype where the player uses multiple “tentacles” as a
